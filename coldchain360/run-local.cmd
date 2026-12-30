@@ -7,8 +7,8 @@ echo ================================================
 echo ColdChain 360 - Local Backend Startup
 echo ================================================
 
-if not defined DB_PASSWORD set /p "DB_PASSWORD=Enter MySQL password:Piyush@1006"
-if not defined JWT_SECRET set /p "JWT_SECRET=Enter Base64 JWT secret:RaS1B0Q/6N4QimOLDua9xrNDCjy7bLTE3FOUyw3jGO8="
+if not defined DB_PASSWORD set /p "DB_PASSWORD=Enter MySQL password: "
+if not defined JWT_SECRET set /p "JWT_SECRET=Enter Base64 JWT secret: "
 
 if not defined DB_PASSWORD goto missing_db
 if not defined JWT_SECRET goto missing_jwt
